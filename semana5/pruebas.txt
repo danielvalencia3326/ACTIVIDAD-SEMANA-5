@@ -1,0 +1,7 @@
+Prueba de rutas del servidor Express:
+
+1. Ruta "/": Muestra el mensaje "Servidor activo". Es la ruta principal.
+
+2. Ruta "/saludo": Muestra el mensaje "Hola comunidad". Es un saludo genérico.
+
+3. Ruta "/mensaje/:nombre": Tiene un parámetro ":nombre". Al escribir un nombre en la URL (ej. /mensaje/juan), el servidor responde "Hola " seguido del nombre ingresado. Esto permite personalizar el saludo.
