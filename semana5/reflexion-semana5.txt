@@ -1,0 +1,15 @@
+Reflexión Semana 5
+
+¿Por qué es importante que una comunidad utilice rutas y APIs propias para su comunicación digital?
+
+Es importante porque las rutas permiten organizar la información que la comunidad puede consultar. Por ejemplo, una ruta GET puede mostrar avisos, calendarios o mensajes importantes. Una ruta POST puede recibir propuestas, reportes o sugerencias de los vecinos.
+
+Al tener una API propia, la comunidad no depende de redes sociales externas que pueden desinformar o saturar de contenido. Todo está bajo su control.
+
+Además, las rutas con parámetros (como /mensaje/:nombre) permiten personalizar la información y hacerla más cercana a cada persona.
+
+Una API bien diseñada facilita la participación ciudadana porque cualquier persona puede enviar o consultar información de forma sencilla y estructurada.
+
+Esto fortalece la confianza en la comunidad, ya que los mensajes tienen fuente clara y están organizados.
+
+En resumen, usar rutas y APIs propias es una herramienta poderosa para construir una comunicación digital ordenada, participativa y democrática.
